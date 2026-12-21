@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Google Cybersecurity Certification 2026</title>
+        <link href="style.css" rel="stylesheet"/>
+    </head>
+    <body>
+         <figure id="img-div"> 
+                <img al="Google Certificate" src="Certificate 1.png" id="image"/>
+            </figure>
+    </body>
+</html>
