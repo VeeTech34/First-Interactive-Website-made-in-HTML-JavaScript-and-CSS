@@ -1,0 +1,87 @@
+<!-- This interactive website is to show how to make a simple basic interactive website.-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Interactive Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+  </head>
+<body>
+  <header>
+    <nav id="navbar">
+      <ul class="nav-links">
+        <li><a href="#welcome-section" class="nav-link">Welcome</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="welcome-section">
+    <h1>Hello, I'm Vicenta. </h1>
+    <p> This is an example of an Interactive Website<p>
+  </section>
+  <section id="projects">
+    <h1> Projects</h1>
+    <div class="projects">
+    <a href="http://127.0.0.1:3000/New Cal 2/index.html?serverWindowId=8b36beeb-8d2a-4581-a01e-78d12aff9e19" target= "_blank" class="project-tile">
+      <img src="New Cal pic.png" alt="">
+      <p><span>&lt;</span>Calculator<span>&gt;</span></p>
+    </a>
+    <a href="http://127.0.0.1:3000/Registration Form/index.html?serverWindowId=5abc4237-0d22-4746-89aa-38257a757840" target="_blank" class="project-tile">
+      <img src="Registration Form pic.png" alt="">
+      <p><span>&lt;</span>Registration Form<span>&gt;</span></p>
+    </a>
+    <a href="http://127.0.0.1:3000/Certificate/index.html?serverWindowId=c68a6c07-688c-4d66-9b7b-60c46a77e8e8" target= "_blank" class="project-tile">
+      <img src="Certificate 1 copy.png" alt="">
+      <p><span>&lt;</span>Google Cybersecurity Certification 2026<span>&gt;</span></p>
+    </a>
+    <a href="http://127.0.0.1:3000/Penguin Animation/index.html?serverWindowId=970b5533-9017-4dc5-99e3-d74724f6b026" target="_blank" class="project-tile">
+      <img src="penguin 2 pic.png" alt=" ">
+      <p><span>&lt;</span>Penguin Animation<span>&gt;</span></p>
+    </a>
+    <!-- Guitar.mp4 is an example of how to put a media file into a website.-->
+    <a href="First Guitar.mp4" target="_media" class="project-tile">
+      <img src="Guitar Pic.png" alt="">
+      <p><span>&lt;</span>Guitar mp4<span>&gt;</span></p>
+    </a>
+    <a href="https://www.youtube.com/watch?v=TR8iQT7Acas" target="_blank" class="project-tile">
+      <img src="Thumnail yt 1280 w  x 720 h _px.png" alt="">
+      <p><span>&lt;</span>Failed Login Attempts Python Code<span>&gt;</span></p>
+    </a>
+    </div>
+    <a href="" class="show-all">
+      Back to the Top <i class="ri-arrow-drop-right-line ri-2x"></i>
+    </a>
+  </section>
+
+  <section id="contact">
+    <h1>Want to see more?</h1>
+    <div class="social-medias">
+      <a href="https://www.youtube.com/@MarieVicenta" target= "_blank" class="social-media">
+        <i class="ri-youtube-fill ri-2x"></i>
+        <p>YouTube</p>
+      </a>
+      <a href="https://www.linkedin.com/in/vicenta-marie/" target= "_blank" class="social-media">
+        <i class="ri-linkedin-box-fill ri-2x"></i>
+        <p>Linkedin</p>
+      </a>
+      <a href="https://www.tiktok.com/" target= "_blank" class="social-media">
+        <i class="ri-tiktok-fill ri-2x"></i>
+        <p>Tik Tok</p>
+      </a>
+      <a href="https://www.facebook.com/" target= "_blank" class="social-media">
+        <i class="ri-messenger-fill ri-2x"></i>
+        <p>Fackbook</p>
+      </a>
+      <a href="https://github.com/Vicenta-marie" id="profile-link" target="_blank" class="social-media">
+        <i class="ri-github-fill ri-2x"></i>
+        <p>GitHub</p>
+      </a>
+    </div>
+  </section>
+  <footer>Created by Vicenta Marie April 2026</footer>
+</body>
+</html>
